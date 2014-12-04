@@ -10,8 +10,11 @@ Express是NodeJs的一个好伙伴，Express是一个MVC框架。
 # 首先，要使用express 命令来创建项目，就首先需要安装npm Express
 
 在命令行中使用下面的命令安装Express模块（安装为全局的 -g）：
+
 `npm install -g express`
+
 执行命令结果如下图，npm会自动去网上下载express，然后进行安装：
+
 `npm http GET https://registry.npmjs.org/express
 npm http 200 https://registry.npmjs.org/express
 npm http GET https://registry.npmjs.org/express/-/express-4.10.4.tgz
@@ -129,6 +132,7 @@ express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
 # 下面再安装express-generator
 
 要想使用express自动创建项目，还需要安装express-generator，使用如下命令进行安装：
+
 `npm install -g express-generator`
 
 结果与上面类似，不再列出来喽
@@ -136,9 +140,11 @@ express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
 # 好的，现在已经可以来创建项目了
 
 ## 1. 新建项目目录
+
 `mkdir brotherservice`
 `cd brotherservice`
 
 ## 2. 生成项目
 使用下面的命令创建项目，express默认使用jade模板，咱们这里选择用ejs，这个好像更加仅仅jsp语法，并且看网上说如果仅仅是数据填充的话，ejs也足够满足了。
+
 `express --ejs --css stylus`

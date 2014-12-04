@@ -7,7 +7,7 @@ Express是NodeJs的一个好伙伴，Express是一个MVC框架。
 
 所以，不扯淡了，开始写Express搭建Web项目的过程吧~毕竟咱是一个普通的码农。
 
-# 首先，要使用express 命令来创建项目，就首先需要安装npm Express
+# 1. 安装npm Express
 
 在命令行中使用下面的命令安装Express模块（安装为全局的 -g）：
 
@@ -129,7 +129,7 @@ express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
 ├── type-is@1.5.3 (mime-types@2.0.3)
 └── accepts@1.1.3 (negotiator@0.4.9, mime-types@2.0.3)`
 
-# 下面再安装express-generator
+# 2. 安装express-generator
 
 要想使用express自动创建项目，还需要安装express-generator，使用如下命令进行安装：
 
@@ -137,7 +137,7 @@ express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
 
 结果与上面类似，不再列出来喽
 
-# 好的，现在已经可以来创建项目了
+# 3. 创建项目
 
 ## 1. 新建项目目录
 

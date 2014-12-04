@@ -25,28 +25,51 @@ npm http GET https://registry.npmjs.org/mime-db
 npm http 304 https://registry.npmjs.org/mime-db
 express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
 ├── merge-descriptors@0.0.2
+
 ├── utils-merge@1.0.0
+
 ├── escape-html@1.0.1
+
 ├── range-parser@1.0.2
+
 ├── fresh@0.2.4
+
 ├── cookie@0.1.2
+
 ├── finalhandler@0.3.2
+
 ├── cookie-signature@1.0.5
+
 ├── media-typer@0.3.0
+
 ├── vary@1.0.0
+
 ├── parseurl@1.3.0
+
 ├── serve-static@1.7.1
+
 ├── methods@1.1.0
+
 ├── content-disposition@0.5.0
+
 ├── path-to-regexp@0.1.3
+
 ├── depd@1.0.0
+
 ├── qs@2.3.3
+
 ├── on-finished@2.1.1 (ee-first@1.1.0)
+
 ├── debug@2.1.0 (ms@0.6.2)
+
 ├── proxy-addr@1.0.4 (forwarded@0.1.0, ipaddr.js@0.1.5)
+
 ├── send@0.10.1 (destroy@1.0.3, ms@0.6.2, mime@1.2.11)
+
 ├── etag@1.5.1 (crc@3.2.1)
+
 ├── type-is@1.5.3 (mime-types@2.0.3)
+
 └── accepts@1.1.3 (negotiator@0.4.9, mime-types@2.0.3)`
 
 # 2. 安装express-generator

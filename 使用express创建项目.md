@@ -18,7 +18,9 @@ Express是NodeJs的一个好伙伴，Express是一个MVC框架。
 `npm http GET https://registry.npmjs.org/express
 npm http 200 https://registry.npmjs.org/express
 npm http GET https://registry.npmjs.org/express/-/express-4.10.4.tgz
+
 .......此处省略若干字，你懂得
+
 npm http GET https://registry.npmjs.org/mime-db
 npm http 304 https://registry.npmjs.org/mime-db
 express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express

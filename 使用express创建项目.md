@@ -34,50 +34,9 @@ Express是NodeJs的一个好伙伴，Express是一个MVC框架。
 ## 2. 生成项目
 使用下面的命令创建项目，express默认使用jade模板，咱们这里选择用ejs，这个好像更加仅仅jsp语法，并且看网上说如果仅仅是数据填充的话，ejs也足够满足了。
 
-`express --ejs --css stylus`
+`express --ejs`  或者 `express -e`
 
-其执行结果如下：
-
-`create : .`
-
-`create : ./package.json`
-
-`create : ./app.js`
-
-`create : ./public`
-
-`create : ./public/javascripts`
-
-`create : ./public/images`
-
-`create : ./public/stylesheets`
-
-`create : ./public/stylesheets/style.styl`
-
-`create : ./views`
-
-`create : ./views/index.ejs`
-
-`create : ./views/error.ejs`
-
-`create : ./routes`
-
-`create : ./routes/index.js`
-
-`create : ./routes/users.js`
-
-`create : ./bin`
-
-`create : ./bin/www`
-
-`install dependencies:`
-
-`  $ cd . && npm install`
-
-
-`run the app:`
-
-`  $ DEBUG=test ./bin/www`
+其执行结果省略，哈哈
 
 express会直接创建一个完整的项目模板，当然，需要哪些东西是自己定制的。
 

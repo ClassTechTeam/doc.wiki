@@ -16,7 +16,9 @@ Express是NodeJs的一个好伙伴，Express是一个MVC框架。
 执行命令结果如下图，npm会自动去网上下载express，然后进行安装：
 
 `npm http GET https://registry.npmjs.org/express
+
 npm http 200 https://registry.npmjs.org/express
+
 npm http GET https://registry.npmjs.org/express/-/express-4.10.4.tgz
 
 .......此处省略若干字，你懂得

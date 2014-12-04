@@ -142,6 +142,7 @@ express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
 ## 1. 新建项目目录
 
 `mkdir brotherservice`
+
 `cd brotherservice`
 
 ## 2. 生成项目

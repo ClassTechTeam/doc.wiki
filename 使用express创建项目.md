@@ -13,31 +13,7 @@ Express是NodeJs的一个好伙伴，Express是一个MVC框架。
 
 `npm install -g express`
 
-执行命令结果如下图，npm会自动去网上下载express，然后进行安装：
-
-`npm http GET https://registry.npmjs.org/express
-
-npm http 200 https://registry.npmjs.org/express
-
-npm http GET https://registry.npmjs.org/express/-/express-4.10.4.tgz
-
-.......此处省略若干字，你懂得
-
-npm http GET https://registry.npmjs.org/mime-db
-npm http 304 https://registry.npmjs.org/mime-db
-express@4.10.4 C:\Users\Administrator\AppData\Roaming\npm\node_modules\express
-
-├── merge-descriptors@0.0.2
-
-...... 再省略若干字，你又懂了，嘿嘿，其实也就是express安装的一些模块结构，咱不水贴，所以，就删了吧
-
-├── send@0.10.1 (destroy@1.0.3, ms@0.6.2, mime@1.2.11)
-
-├── etag@1.5.1 (crc@3.2.1)
-
-├── type-is@1.5.3 (mime-types@2.0.3)
-
-└── accepts@1.1.3 (negotiator@0.4.9, mime-types@2.0.3)`
+执行命令结果如下图，npm会自动去网上下载express，然后进行安装,本来列出来结果的，可是感觉影响美观，没有化妆漂亮，所以，就不要了，这叫宁缺毋滥，哈哈。你自己安装以后，可以看看打印出来的东西。
 
 # 2. 安装express-generator
 
